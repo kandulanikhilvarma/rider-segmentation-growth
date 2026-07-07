@@ -35,6 +35,22 @@ Cyclistic's marketing team needs to convert casual riders into annual members. T
 
 ---
 
+## Architecture
+
+```mermaid
+flowchart LR
+    A["Divvy trip data<br/>12 CSVs · ~5.7M rows"] --> B["BigQuery load"]
+    B --> C["01_data_cleaning.sql<br/>remove invalid rides"]
+    C --> D["02_data_merging.sql<br/>unify 12 months → 5.5M"]
+    D --> E["03_analysis_queries.sql<br/>member vs casual"]
+    E --> F["Tableau Public dashboard"]
+    F --> G["Report & recommendations"]
+```
+
+- **Load** — twelve monthly CSVs (~5.7M rows) are staged into BigQuery.
+- **Clean & merge** — invalid rides are removed and months unified into a 5.5M-row table.
+- **Analyse** — member-vs-casual behaviour in SQL, visualised in Tableau Public.
+
 ## Key Findings
 
 ### Finding 1 — Ride Duration: Casuals Ride 63% Longer
