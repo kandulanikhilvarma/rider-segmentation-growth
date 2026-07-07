@@ -44,7 +44,7 @@ flowchart LR
     C --> D["02_data_merging.sql<br/>unify 12 months → 5.5M"]
     D --> E["03_analysis_queries.sql<br/>member vs casual"]
     E --> F["Tableau Public dashboard"]
-    F --> G["Report & recommendations"]
+    F --> G["Report and recommendations"]
 ```
 
 - **Load** — twelve monthly CSVs (~5.7M rows) are staged into BigQuery.
