@@ -1,1 +1,23 @@
+# Credentials / secrets — never commit cloud keys
+.env
+.env.*
+!.env.example
+service-account*.json
+gcp-key*.json
+*credentials*.json
 
+# Large data extracts (raw trip CSVs are not committed)
+data/raw/*.csv
+data/processed/*.csv
+data/analyzed/*.csv
+!data/**/sample*.csv
+
+# Tableau temp / local extracts
+*.twbr
+*.hyper
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

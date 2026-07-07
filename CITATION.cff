@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Cyclistic Bike-Share: Member vs. Casual Rider Analysis"
+authors:
+  - family-names: Kandula
+    given-names: Nikhilvarma
+    email: kandulanikhilvarma@gmail.com
+    website: "https://kandula.studio"
+type: software
+url: "https://github.com/kandulanikhilvarma/rider-segmentation-growth"
+repository-code: "https://github.com/kandulanikhilvarma/rider-segmentation-growth"
+license: MIT
+keywords:
+  - bike-share
+  - customer-segmentation
+  - bigquery
+  - sql
+  - tableau
